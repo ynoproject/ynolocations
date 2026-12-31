@@ -709,8 +709,8 @@
 			{ "title": "Graffiti Sector: Slime Cherry Crypt", "urlTitle": "Graffiti_Sector#Slime_Cherry_Crypt", "coords": { "x1": 318, "y1": 85, "x2": 449, "y2": 150 } }
 		],
 		"1274": [
-			{ "title": "Maple Forest: Bamboo Forest", "urlTitle": "Maple_Forest#Bamboo_Forest", "coords": { "x1": 0, "y1": -1, "x2": 137, "y2": -1 } },
-			{ "title": "Maple Forest: Golden Chinatown", "urlTitle": "Maple_Forest#Golden_Chinatown", "coords": { "x1": 138, "y1": -1, "x2": 321, "y2": -1 } },
+			{ "title": "Bamboo Forest", "coords": { "x1": 0, "y1": -1, "x2": 137, "y2": -1 } },
+			{ "title": "Golden Chinatown", "coords": { "x1": 138, "y1": -1, "x2": 321, "y2": -1 } },
 			"Maple Forest"
 		],
 		"1276": [
@@ -927,7 +927,7 @@
 			{ "title": "Pancake World: Dinosaur Abode", "urlTitle": "Pancake_World", "coords": { "x1": -1, "y1": 55, "x2": -1, "y2": 99 } }
 		],
 		"1622": [
-			{ "title": "Maple Forest: Golden Chinatown", "urlTitle": "Maple_Forest#Golden_Chinatown", "coords": { "x1": 0, "y1": -1, "x2": 21, "y2": -1 } },
+			{ "title": "Golden Chinatown", "coords": { "x1": 0, "y1": -1, "x2": 21, "y2": -1 } },
 			{ "title": "Grand Beach", "coords": { "x1": 22, "y1": -1, "x2": 39, "y2": -1 } },
 			{ "title": "Totem Hotel", "coords": { "x1": 40, "y1": -1, "x2": 79, "y2": -1 } }
 		],
@@ -976,7 +976,6 @@
 		"1712": { "title": "Snow White Field: Puppet's Theatre", "urlTitle": "Snow_White_Field#Puppet's_Theatre" },
 		"1714": "Private Rooms",
 		"1719": "Lit Tile Path",
-		"1721": { "title": "Nazca Valley: Ambulance Parking Facility", "urlTitle": "Nazca_Valley#White_Stone" },
 		"1722": [
 			{ "title": "Elemental Caves", "coords": { "x1": 0, "y1": -1, "x2": 85, "y2": -1 } },
 			{ "title": "Playing Card Dungeon: Golden Casino", "urlTitle": "Playing_Card_Dungeon#Golden_Casino", "coords": { "x1": 86, "y1": -1, "x2": 189, "y2": -1 } },
@@ -984,14 +983,14 @@
 		],
 		"1723": [
 			{ "title": "Elemental Caves", "coords": { "x1": 0, "y1": -1, "x2": 92, "y2": -1 } },
-			{ "title": "Nazca Valley: Eggplant Domain", "urlTitle": "Nazca_Valley#Blue_Stone", "coords": { "x1": 93, "y1": -1, "x2": 186, "y2": -1 } },
+			{ "title": "Eggplant Domain", "coords": { "x1": 93, "y1": -1, "x2": 186, "y2": -1 } },
 			{ "title": "Energy Complex", "coords": { "x1": 187, "y1": -1, "x2": 399, "y2": -1 } }
 		],
 		"1725": [
 			{ "title": "Deep Blue Graveyard", "coords": { "x1": 0, "y1": -1, "x2": 94, "y2": -1 } },
 			{ "title": "Restored Sky Kingdom", "coords": { "x1": 95, "y1": -1, "x2": 219, "y2": -1 } },
 			{ "title": "Maple Forest: Lollipop Isle", "urlTitle": "Maple_Forest#Golden_Chinatown" ,"coords": { "x1": 220, "y1": 0, "x2": 289, "y2": 42 } },
-			{ "title": "Nazca Valley: Space Construction Site", "urlTitle": "Nazca_Valley#Red_and_Blue_Stone", "coords": { "x1": 220, "y1": 43, "x2": 289, "y2": 99 } }
+			{ "title": "Space Construction Site", "coords": { "x1": 220, "y1": 43, "x2": 289, "y2": 99 } }
 		],
 		"1726": [
 			{ "title": "Honeybee Laboratory", "coords": { "x1": 0, "y1": -1, "x2": 102, "y2": -1 } },
@@ -1008,13 +1007,13 @@
 		],
 		"1730": [
 			{ "title": "Rainbow Pottery Zone", "coords": { "x1": 0, "y1": 0, "x2": 84, "y2": 80 } },
-			{ "title": "Nazca Valley: Panda Checkers Area", "urlTitle": "Nazca_Valley#Light_Green_Stone", "coords": { "x1": 85, "y1": 0, "x2": 184, "y2": 80 } },
-			{ "title": "Nazca Valley: Squid Zone", "urlTitle": "Nazca_Valley#Light_Blue_Stone", "coords": { "x1": 185, "y1": 0, "x2": 277, "y2": 80 } },
-			{ "title": "Nazca Valley: Stove", "urlTitle": "Nazca_Valley#Red_and_Green_Stone", "coords": { "x1": 278, "y1": 0, "x2": 349, "y2": 80 } },
+			{ "title": "Panda Checkers Area", "coords": { "x1": 85, "y1": 0, "x2": 184, "y2": 80 } },
+			{ "title": "Squid Zone", "coords": { "x1": 185, "y1": 0, "x2": 277, "y2": 80 } },
+			{ "title": "Stove", "coords": { "x1": 278, "y1": 0, "x2": 349, "y2": 80 } },
 			{ "title": "Elemental Caves: Thunder Valley", "urlTitle": "Elemental_Caves#Thunder_Valley", "coords": { "x1": 0, "y1": 81, "x2": 84, "y2": 159 } },
 			{ "title": "Nazca Valley: Psychedelic Dungeon", "urlTitle": "Nazca_Valley#Purple_Stone", "coords": { "x1": 85, "y1": 81, "x2": 184, "y2": 159 } },
 			{ "title": "Digital Alley", "coords": { "x1": 185, "y1": 81, "x2": 277, "y2": 159 } },
-			{ "title": "Nazca Valley: Sunny Town", "urlTitle": "Nazca_Valley#Green_and_Salmon_Stone" }
+			{ "title": "Sunny Town" }
 		],
 		"1733": { "title": "Twisted Thickets: The Peak", "urlTitle": "Twisted_Thickets" },
 		"1736": "Opal Archives",
@@ -1040,7 +1039,7 @@
 			"Industrial Hotel"
 		],
 		"1807": [
-			{ "title": "Nazca Valley: Fried Egg Zone", "urlTitle": "Nazca_Valley#Pink_and_Cyan_Stone", "coords": { "x1": 124, "y1": -1, "x2": 249, "y2": -1 } },
+			{ "title": "Fried Egg Zone", "coords": { "x1": 124, "y1": -1, "x2": 249, "y2": -1 } },
 			"Serum Laboratory"
 		],
 		"1809": [
@@ -1185,7 +1184,7 @@
 		],
 		"2040": [
 			{ "title": "Faces Zone", "coords": { "x1": 130, "y1": 0, "x2": 199, "y2": 62 } },
-			{ "title": "Nazca Valley: Monochrome Dungeon", "urlTitle": "Nazca_Valley#Purple_Stone", "coords": { "x1": 122, "y1": 77, "x2": 213, "y2": 140 } },
+			{ "title": "Monochrome Dungeon", "coords": { "x1": 122, "y1": 77, "x2": 213, "y2": 140 } },
 			{ "title": "Sea Slug House: Orange Alley", "urlTitle": "Sea_Slug_House#Orange_Alley", "coords": { "x1": 95, "y1": 168, "x2": 212, "y2": 199 } },
 			{ "title": "Lively Tower", "coords": { "x1": 214, "y1": 0, "x2": 399, "y2": 199 } },
 			"Four Seasons Forest"
