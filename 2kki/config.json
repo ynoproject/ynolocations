@@ -1011,7 +1011,7 @@
 			{ "title": "Squid Zone", "coords": { "x1": 185, "y1": 0, "x2": 277, "y2": 80 } },
 			{ "title": "Stove", "coords": { "x1": 278, "y1": 0, "x2": 349, "y2": 80 } },
 			{ "title": "Elemental Caves: Thunder Valley", "urlTitle": "Elemental_Caves#Thunder_Valley", "coords": { "x1": 0, "y1": 81, "x2": 84, "y2": 159 } },
-			{ "title": "Nazca Valley: Psychedelic Dungeon", "urlTitle": "Nazca_Valley#Purple_Stone", "coords": { "x1": 85, "y1": 81, "x2": 184, "y2": 159 } },
+			{ "title": "Monochrome Dungeon: Psychedelic Dungeon", "urlTitle": "Monochrome_Dungeon#Psychedelic_Dungeon", "coords": { "x1": 85, "y1": 81, "x2": 184, "y2": 159 } },
 			{ "title": "Digital Alley", "coords": { "x1": 185, "y1": 81, "x2": 277, "y2": 159 } },
 			{ "title": "Sunny Town" }
 		],
